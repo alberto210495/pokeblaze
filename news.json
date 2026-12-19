@@ -1,0 +1,464 @@
+{
+ "updated": "2026-12-19T05:18:57.731Z",
+ "sources": [
+  {
+   "id": "pokejungle",
+   "name": "PokéJungle",
+   "site": "https://pokejungle.net",
+   "lang": "en",
+   "ok": true
+  },
+  {
+   "id": "pokemonblog",
+   "name": "Pokémon Blog",
+   "site": "https://pokemonblog.com",
+   "lang": "en",
+   "ok": true
+  },
+  {
+   "id": "dexerto",
+   "name": "Dexerto",
+   "site": "https://www.dexerto.com/pokemon/",
+   "lang": "en",
+   "ok": true
+  },
+  {
+   "id": "gohub",
+   "name": "Pokémon GO Hub",
+   "site": "https://pokemongohub.net",
+   "lang": "en",
+   "ok": true
+  },
+  {
+   "id": "nintendolife",
+   "name": "Nintendo Life",
+   "site": "https://www.nintendolife.com",
+   "lang": "en",
+   "ok": true
+  },
+  {
+   "id": "siliconera",
+   "name": "Siliconera",
+   "site": "https://www.siliconera.com",
+   "lang": "en",
+   "ok": true
+  },
+  {
+   "id": "nintenderos",
+   "name": "Nintenderos",
+   "site": "https://www.nintenderos.com",
+   "lang": "es",
+   "ok": true
+  }
+ ],
+ "items": [
+  {
+   "title": "Nintendo UK’s 2026 highlights video spotlights Pokémon, Zelda and more",
+   "link": "https://pokemonblog.com/2026/12/18/nintendo-uks-2026-highlights-video-spotlights-pokemon-zelda-and-more/",
+   "date": "2026-12-19T05:14:12.000Z",
+   "summary": "Nintendo UK has released a year-in-review video showcasing selected 2026 highlights for Nintendo Switch 2 and Nintendo Switch. Featured games include Pokémon Pokopia for Nintendo Switch 2, Pokémon Champions for Nintendo Switch and Nintendo…",
+   "source": "pokemonblog",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon GO Tour: Alola brings Type: Null and Silvally debut in February",
+   "link": "https://pokemonblog.com/2026/12/18/pokemon-go-tour-alola-brings-type-null-and-silvally-debut-in-february/",
+   "date": "2026-12-19T05:08:38.000Z",
+   "summary": "Type: Null and Silvally will debut in Pokémon GO during Pokémon GO Tour: Alola in February 2027, with Type: Null appearing in five-star raids. Trainers can evolve Type: Null using 50 Candy after earning 20 hearts with it as their buddy…",
+   "source": "pokemonblog",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon Champions’ 2027 Global Challenge III runs Dec. 24-27",
+   "link": "https://pokemonblog.com/2026/12/18/pokemon-champions-2027-global-challenge-iii-runs-dec-24-27/",
+   "date": "2026-12-19T05:07:21.000Z",
+   "summary": "Registration is open for the 2027 Global Challenge III Online Competition in Pokémon Champions, with sign-ups available through Dec. 27 at 5:59 p.m. PST. The Double Battle tournament uses Regulation Set M-D and runs from Dec. 24 at 6 p.m…",
+   "source": "pokemonblog",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon HOME maintenance began Dec. 17 with end time unannounced",
+   "link": "https://pokemonblog.com/2026/12/18/pokemon-home-maintenance-began-dec-17-with-end-time-unannounced/",
+   "date": "2026-12-19T05:06:02.000Z",
+   "summary": "Pokémon HOME entered system maintenance on Dec. 17 at 1 p.m. UTC, The Pokémon Company announced, with no completion time provided in its notice. The maintenance may temporarily prevent players from accessing the service; the announcement…",
+   "source": "pokemonblog",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon Kids TV releases Animated Pokédex Season 6 compilation",
+   "link": "https://pokemonblog.com/2026/12/18/pokemon-kids-tv-releases-animated-pokedex-season-6-compilation/",
+   "date": "2026-12-19T05:04:45.000Z",
+   "summary": "Pokémon Kids TV has released a compilation of Season 6 of its Animated Pokédex series, which uses short animations to show Pokémon’s daily lives and ecology. The 12-minute video features Magikarp, Chewtle, Mienfoo, Cyndaquil, Blitzle…",
+   "source": "pokemonblog",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon anime’s next Liko and Roy season set for October 2027",
+   "link": "https://pokemonblog.com/2026/12/18/pokemon-animes-next-liko-and-roy-season-set-for-october-2027/",
+   "date": "2026-12-19T05:03:00.000Z",
+   "summary": "A new teaser confirms that the next season of the Pokémon anime following Liko and Roy is scheduled to begin airing in October 2027. The announcement promises new encounters and adventures but did not reveal further details about the…",
+   "source": "pokemonblog",
+   "lang": "en"
+  },
+  {
+   "title": "The Wand Company’s Nest Ball replica is now available",
+   "link": "https://pokemonblog.com/2026/12/18/the-wand-companys-nest-ball-replica-is-now-available/",
+   "date": "2026-12-19T05:00:23.000Z",
+   "summary": "The Wand Company has released its officially licensed Nest Ball replica, which debuted Nov. 30, 2026, and is available through Pokémon Center in the U.S. and U.K. and select retail partners while supplies last. The green-and-white replica…",
+   "source": "pokemonblog",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon Pokopia launches N-1 Grand Prix campaign with prizes for 100 fans",
+   "link": "https://pokemonblog.com/2026/12/18/pokemon-pokopia-launches-n-1-grand-prix-campaign-with-prizes-for-100-fans/",
+   "date": "2026-12-19T04:57:40.000Z",
+   "summary": "Pokémon is holding the N-1 Grand Prix campaign on the Pokémon Information Bureau account on X from Dec. 18-31, inviting fans to share the most relaxing way to spend time in Pokémon Pokopia. One hundred winners will be selected by lottery…",
+   "source": "pokemonblog",
+   "lang": "en"
+  },
+  {
+   "title": "Scopely reveals how Silvally’s Adventure Effect works",
+   "link": "https://pokemongohub.net/post/news/pokemon-go-tour-alola-type-null-silvally-memory-shards/",
+   "date": "2026-12-19T00:00:39.000Z",
+   "summary": "In its latest official announcement for Pokémon GO Tour: Alola, Scopely has confirmed that Silvally’s signature move, Multi-Attack, will have an Adventure Effect that changes with Silvally’s type. When we first wrote about the February…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Clone Special Raid Day 2026 (Armored Mewtwo from 2 to 5 PM)",
+   "link": "https://pokemongohub.net/post/event/clone-special-raid-day-2026/",
+   "date": "2026-12-18T22:00:59.000Z",
+   "summary": "Clone Pikachu, Clone Venusaur, Clone Charizard, and Clone Blastoise return to Pokémon GO on Saturday, December 19, 2026, for Clone Special Raid Day. These four Pokémon made their GO debut during the Pokémon Day celebration in February…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Gone Fishing Event: Wishiwashi and Shiny Tatsugiri Debut!",
+   "link": "https://pokemongohub.net/post/event/gone-fishing-january-2027/",
+   "date": "2026-12-18T21:00:37.000Z",
+   "summary": "Wishiwashi makes its Pokémon GO debut in Party Play encounters during the Gone Fishing event! For the first time, you’ll also have a chance to catch Shiny Tatsugiri in one-star raids. Which of its three forms you’ll find depends on where…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "GO Pass January 2027: Reshiram and the Lucky Trinket Return!",
+   "link": "https://pokemongohub.net/post/guide/pokemon-go-january-2027-go-pass/",
+   "date": "2026-12-18T17:55:56.000Z",
+   "summary": "You can encounter Reshiram for free in Pokémon GO’s January 2027 GO Pass, and if you’re lucky, it can be Shiny! The Lucky Trinket also returns as the final reward on the GO Pass Deluxe track. January’s GO Pass runs from January 5 to…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon Sleep details its New Year 2027 event",
+   "link": "https://pokejungle.net/2026/12/17/pokemon-sleep-details-its-new-year-2027-event/",
+   "date": "2026-12-18T04:10:29.000Z",
+   "summary": "Pokémon Sleep is celebrating the new year with a two-week event for players: the New Year 2027 event! It’s commemorating the Pokémon that were released this year and they will be more likely to appear. The event will run from Monday…",
+   "source": "pokejungle",
+   "lang": "en"
+  },
+  {
+   "title": "Gigantamax Inteleon Special Max Battle Event (GMT+8 to GMT+14 Only)",
+   "link": "https://pokemongohub.net/post/event/gigantamax-inteleon-special-max-battle-event/",
+   "date": "2026-12-18T01:41:07.000Z",
+   "summary": "To compensate for the technical issues that occurred during the original event, Scopely is holding a special Gigantamax Inteleon Max Battle makeup event for affected Trainers on Sunday, January 17, 2027 in the GMT+8 through GMT+14 time…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Super Mega Froslass Raid Day",
+   "link": "https://pokemongohub.net/post/event/super-mega-froslass-raid-day/",
+   "date": "2026-12-17T18:02:51.000Z",
+   "summary": "Mega Froslass debuts during Froslass Super Mega Raid Day on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time. Mega Frolass appears in Super Mega Raids with an increased chance to be Shiny, and you can get up to six free…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "TCG Pocket Legend of the Silver Ocean ex Card Analysis",
+   "link": "https://pokemongohub.net/post/tcg-pocket/legend-of-the-silver-ocean-ex-card-analysis/",
+   "date": "2026-12-17T14:20:44.000Z",
+   "summary": "As 2026 wraps up, Pokémon TCG Pocket players have a new mini expansion titled Legend of the Silver Ocean making noise in the meta. With a bunch of new ex cards in the mix, headlined by a second Lugia ex after Wisom of Sea and Sky, will the…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon News This Week: Shiny Yveltal, Bear Walker Skateboards, Mystery Gifts, Plushies and More",
+   "link": "https://pokemongohub.net/post/news/pokemon-news-this-week-shiny-yveltal-bear-walker-skateboards-mystery-gifts-plushies-and-more/",
+   "date": "2026-12-17T08:52:08.000Z",
+   "summary": "The holiday season is in full swing, and the Pokémon news just keeps on coming! From Shiny Yveltal mystery gift in Legends: Z-A, to new plushies galore, Bear Walker Skateboards, 30th Anniversary t-shirts for every single Pokémon ever, and…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon GO events for late December 2026 and early January 2027",
+   "link": "https://pokejungle.net/2026/12/16/pokemon-go-events-for-late-december-2026-and-early-january-2027/",
+   "date": "2026-12-17T03:53:42.000Z",
+   "summary": "The year is closing out with festive Pokémon costumes and a lackluster New Year’s event in Pokémon GO — but that doesn’t mean 2027 will be boring. Charcadet will be the featured Pokémon for January’s Community Day, which is sure to be…",
+   "source": "pokejungle",
+   "lang": "en"
+  },
+  {
+   "title": "EA’s CEO Takes Charge of Pokémon GO’s Parent Group as Scopely and EA Unite",
+   "link": "https://pokemongohub.net/post/news/eas-ceo-takes-charge-of-pokemon-gos-parent-group-as-scopely-and-ea-unite/",
+   "date": "2026-12-16T17:49:38.000Z",
+   "summary": "Saudi Arabia’s Public Investment Fund (PIF) has announced the formation of Savvy Entertainment, a new gaming and entertainment group that intends to bring Electronic Arts (EA), Scopely, the company behind Pokémon GO, and ESL FACEIT Group…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pokemon Go player shoots father dead during daughter’s gymnastics practice",
+   "link": "https://www.dexerto.com/pokemon/pokemon-go-player-gymnastics-practice-incident-3437240/",
+   "date": "2026-12-16T16:06:21.000Z",
+   "summary": "A Pokemon Go player is charged with murder after shooting a father who was helping his daughter practice gymnastics.",
+   "source": "dexerto",
+   "lang": "en"
+  },
+  {
+   "title": "Bergmite Spotlight Hour: Last Minute Guide (December 2026)",
+   "link": "https://pokemongohub.net/post/tips-and-tricks/bergmite-spotlight-hour-last-minute-guide-december-2026/",
+   "date": "2026-12-16T13:11:59.000Z",
+   "summary": "Pokémon Spotlight Hour will feature a different Pokémon and a special bonus for one hour at 6:00 p.m. local time on Thursday during the month of December. Halloween Bergmite Spotlight Hour takes place on December 17th, 2026, from 6:00 to…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon Sleep: New Year 2027 Event",
+   "link": "https://pokemongohub.net/post/sleep/pokemon-sleep-new-year-2027-event/",
+   "date": "2026-12-16T09:09:57.000Z",
+   "summary": "The 2027 New Year event is coming in Pokémon Sleep, with a focus on celebrating all the Pokémon who were added to Pokémon Sleep throughout 2026! Week 1 Event Period: Monday December 28th at 4:00 a.m. to Monday January 4th at 3:59 a.m. Week…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "TCG Pocket Legend of the Silver Ocean: All Themed Collection and Secret Missions",
+   "link": "https://pokemongohub.net/post/tcg-pocket/tcg-pocket-legend-of-the-silver-ocean-all-themed-collection-and-secret-missions/",
+   "date": "2026-12-16T04:27:57.000Z",
+   "summary": "The final Pokémon TCG Pocket set of 2026, Legend of the Silver Ocean, is here with an action-packed meta, jaw-dropping artwork, and popular Pokémon cards that make it the perfect booster pack to rip during this time! As the C2 major…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Winter Marathon: Warming Up",
+   "link": "https://pokemongohub.net/post/event/winter-marathon-warming-up/",
+   "date": "2026-12-15T21:43:28.000Z",
+   "summary": "Winter Marathon: Warming Up runs from Tuesday, January 5, at 10:00 a.m. to Monday, January 11, 2027, at 8:00 p.m. local time. The event introduces Shiny Clobbopus! The event increases the chance to encounter Shiny Machop and Shiny Scraggy…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Charcadet Community Day (January 2027)",
+   "link": "https://pokemongohub.net/post/event/charcadet-community-day-january-2027/",
+   "date": "2026-12-15T18:02:46.000Z",
+   "summary": "The January 2027 Community Day features Charcadet, the Fire Child Pokémon! Join the event on Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. local time to enjoy 3x Stardust, increased Charcadet spawns, and a chance to encounter…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Daydream Destinations: Choose Your Path Timed Research",
+   "link": "https://pokemongohub.net/post/research/daydream-destinations-choose-your-path-timed-research/",
+   "date": "2026-12-15T08:00:40.000Z",
+   "summary": "Choose Your Path Timed Research returns to non-event weeks in Pokémon GO during the season of Daydream Destinations, letting Trainers experience the game in the way they want! Through the Choose Your Path Timed Research, you’ll get the…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon GO January 2027 Events",
+   "link": "https://pokemongohub.net/post/event/pokemon-go-january-2027-events/",
+   "date": "2026-12-14T21:21:31.000Z",
+   "summary": "The Pokémon GO January 2027 events schedule is here! We’re kicking off the second month of Daydream Destinations with Treecko Community Day Classic on January 2, followed by Winter Marathon: Warming Up on January 5. We’re getting two Super…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Treecko Community Day Classic (January 2027)",
+   "link": "https://pokemongohub.net/post/event/treecko-community-day-classic-january-2027/",
+   "date": "2026-12-14T09:22:07.000Z",
+   "summary": "Pokémon GO January 2027 Community Day Classic features Treecko, the Wood Gecko Pokémon! It returns with its exclusive move, Frenzy Plant, for Sceptile. Join the event on Saturday, January 2, 2027, from 2:00 p.m. to 5:00 p.m. local time to…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "This Week in Pokémon GO: December 14–20, 2026 (Armored Mewtwo and Clone Pokémon Return!)",
+   "link": "https://pokemongohub.net/post/news/this-week-in-pokemon-go-december-14-20-2026-armored-mewtwo-and-clone-pokemon-return/",
+   "date": "2026-12-13T16:34:52.000Z",
+   "summary": "Armored Mewtwo is back in Pokémon GO this Saturday, December 19! You’ve got three hours to raid it, from 2:00 to 5:00 p.m. local time. If you’re after Clone Pikachu, Venusaur, Charizard or Blastoise, head out before 2:00 p.m. or stick…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pokemon card theft suspects caught after high-speed chase through oncoming traffic",
+   "link": "https://www.dexerto.com/pokemon/pokemon-card-theft-suspects-caught-after-high-speed-chase-through-oncoming-traffic-3436203/",
+   "date": "2026-12-12T16:48:34.000Z",
+   "summary": "Two suspected Pokemon card thieves have been arrested after leading police on a high-speed chase that saw them drive against oncoming traffic.",
+   "source": "dexerto",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon GO December 2026 Community Day PvE Tier List",
+   "link": "https://pokemongohub.net/post/meta/december-2026-community-day-pve-tier-list/",
+   "date": "2026-12-12T05:00:39.000Z",
+   "summary": "Greetings Trainers! The December Community Day recap brings back every Pokémon featured in the 2026 Community Days. Evolving the featured lines during the event window grants each one its Community Day move again. That makes it a good…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon GO December 2026 Community Day",
+   "link": "https://pokemongohub.net/post/event/pokemon-go-december-2026-community-day/",
+   "date": "2026-12-12T05:00:06.000Z",
+   "summary": "Pokémon GO December 2026 Community Day takes place Saturday, December 12, and Sunday, December 13, 2026, from 2:00 p.m. to 5:00 p.m. local time and features all of the Community Day Pokémon from 2026. As in past years, a different lineup…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Snom, Frosmoth and costumed Riolu arrive in Pokémon Sleep’s holiday event",
+   "link": "https://pokejungle.net/2026/12/11/snom-frosmoth-and-costumed-riolu-arrive-in-pokemon-sleeps-holiday-event/",
+   "date": "2026-12-11T15:14:37.000Z",
+   "summary": "Pokémon Sleep‘s holiday celebration has been detailed: a Double Dream Shard Research event will be taking place for one week and will also introduce Riolu wearing a Santa hat, Snom and Frosmoth to the game. It will take place from Monday…",
+   "source": "pokejungle",
+   "lang": "en"
+  },
+  {
+   "title": "Minior Showers: Geminids (December 2026)",
+   "link": "https://pokemongohub.net/post/event/minior-showers-geminids-december-2026/",
+   "date": "2026-12-11T08:35:09.000Z",
+   "summary": "Minior Showers brings with it the different core forms of Minior, and is a series of events timed to coincide with real-world meteor showers. The third event runs from December 11 to 16, 2026, bringing with it the debut of two new Colour…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon Sleep: Good Sleep Day (December 2026)",
+   "link": "https://pokemongohub.net/post/sleep/pokemon-sleep-good-sleep-day-december-2026/",
+   "date": "2026-12-11T08:34:29.000Z",
+   "summary": "The next Good Sleep Day event has been announced, for December 2026! This is the forty second Good Sleep Day event, and the twelfth of 2026. There will be bonuses, such as bonus sleep points and increased sleep EXP for Pokémon. Mew may…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon Fossil Museum in Gwangju (Korea Exclusive Event)",
+   "link": "https://pokemongohub.net/post/event/pokemon-fossil-museum-in-gwangju-korea-exclusive-event/",
+   "date": "2026-12-11T08:10:45.000Z",
+   "summary": "Trainers in Korea, buckle up for a unique experience at the exhibition held at the Gwangju National Science Museum, where you can compare various fossil Pokémon with actual fossils and enjoy a special event in Pokémon GO to encounter…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Warm cozy furniture set Mystery Gift now available in Pokémon Pokopia",
+   "link": "https://pokejungle.net/2026/12/10/warm-cozy-furniture-set-mystery-gift-now-available-in-pokemon-pokopia/",
+   "date": "2026-12-10T15:14:50.000Z",
+   "summary": "The second Pokémon 30th anniversary furniture set Mystery Gift is now available to redeem in Pokémon Pokopia — the warm cozy furniture set will be available until Thursday, February 4, 2027, and can be claimed with the same Mystery Gift…",
+   "source": "pokejungle",
+   "lang": "en"
+  },
+  {
+   "title": "Shiny Yveltal Mystery Gift now available in Pokémon Legends: Z-A for a limited time",
+   "link": "https://pokejungle.net/2026/12/10/shiny-yveltal-mystery-gift-now-available-in-pokemon-legends-z-a-for-a-limited-time/",
+   "date": "2026-12-10T14:39:46.000Z",
+   "summary": "Owners of Pokémon Legends: Z-A can now claim a Shiny Yveltal with a new Mystery Gift code! There’s also still time to claim Shiny Xerneas if you haven’t, so make sure to get both. How to claim Shiny Yveltal To get Shiny Destruction…",
+   "source": "pokejungle",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon News This Week: Pokopia DLC Release Day, Vanquish, GCDS, Wild Card Movie, Plushies and More",
+   "link": "https://pokemongohub.net/post/news/pokemon-news-this-week-pokopia-dlc-release-day-vanquish-gcds-wild-card-movie-plushies-and-more/",
+   "date": "2026-12-10T08:24:53.000Z",
+   "summary": "It has been an exciting week in the world of Pokémon! The new Pokémon Pokopia Expansion Pass: Dazzling Decorations is now available, clothing collaborations with Vanquish and GCDS have been shared, a new movie teaser trailer is live…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "11-year-old girl’s Pokemon card obsession may have saved her from a mountain lion",
+   "link": "https://www.dexerto.com/pokemon/11-year-old-girls-pokemon-card-obsession-may-have-saved-her-from-a-mountain-lion-3435313/",
+   "date": "2026-12-09T16:16:21.000Z",
+   "summary": "An 11-year-old California girl’s obsession with Pokemon cards may have inadvertently saved her from a dangerous encounter with a mountain lion.",
+   "source": "dexerto",
+   "lang": "en"
+  },
+  {
+   "title": "Starly Spotlight Hour (December 2026): Last Minute Guide",
+   "link": "https://pokemongohub.net/post/tips-and-tricks/starly-spotlight-hour-december-2026-last-minute-guide/",
+   "date": "2026-12-09T13:46:45.000Z",
+   "summary": "Starly Spotlight Hour takes place on December 10th, 2026, from 6:00 to 7:00 pm local time, with a bonus of 2x stardust for catching Pokémon. This Spotlight Hour is the second December 2026 Pokémon spotlight and is especially exciting as…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pikachu card drawn by fan on Nintendo 3DS sells for over $4 million",
+   "link": "https://www.dexerto.com/pokemon/pikachu-card-drawn-by-fan-on-nintendo-3ds-sells-for-over-4-million-3435169/",
+   "date": "2026-12-09T12:26:22.000Z",
+   "summary": "The Pikachu card, one of just 100 copies awarded to its illustrator, was created as part of a competition to design artwork for actual cards.",
+   "source": "dexerto",
+   "lang": "en"
+  },
+  {
+   "title": "8 Legendary Bosses Take Over Pokémon GO’s Five-Star Raids",
+   "link": "https://pokemongohub.net/post/news/pokemon-go-legendary-raids-december-9-15-2026/",
+   "date": "2026-12-09T08:35:59.000Z",
+   "summary": "Trainers, eight Legendary Pokémon are featured in Pokémon GO’s five-star raid rotation from December 9 to 15, 2026. The lineup includes Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago. If you’re chasing a…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon Sleep: Holiday 2026 Double Dream Shard Research & Snom Debut",
+   "link": "https://pokemongohub.net/post/sleep/pokemon-sleep-holiday-2026-double-dream-shard-research-snom-debut/",
+   "date": "2026-12-09T08:33:41.000Z",
+   "summary": "The 2026 Holiday event is coming in Pokémon Sleep, with a focus on ice-type Pokémon and bringing with it the debut of Snom, Frosmoth, and Riolu wearing a red hat! Event Period: Monday December 21st at 4:00 a.m. to Monday December 29th at…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Niantic Spatial Turns Years of 3D Mapping Into Vega, an AI Model for Robotics and Defense",
+   "link": "https://pokemongohub.net/post/news/niantic-spatial-turns-years-of-3d-mapping-into-vega-an-ai-model-for-robotics-and-defense/",
+   "date": "2026-12-09T06:15:17.000Z",
+   "summary": "After years of teasing its spatial AI plans, Niantic Spatial has officially unveiled Vega. Announced on December 8, 2026, by the company formed after Scopely bought Pokémon GO, the model turns phone footage, 360-degree video, drone…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon Pokopia’s Dazzling Decorations DLC is out now: Full 3.0.0 update patch notes",
+   "link": "https://pokejungle.net/2026/12/08/pokemon-pokopias-dazzling-decorations-dlc-is-out-now-full-3-0-0-update-patch-notes/",
+   "date": "2026-12-09T02:29:33.000Z",
+   "summary": "The second part of Pokémon Pokopia‘s Expansion Pass DLC, Dazzling Decorations, is now available after updating the game to version 3.0.0. Accessing its contents requires players to have completed the requests “Raise the environment level!”…",
+   "source": "pokejungle",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon: Wild Card movie gets new trailer and details",
+   "link": "https://pokejungle.net/2026/12/08/pokemon-wild-card-movie-gets-new-trailer-and-details/",
+   "date": "2026-12-08T14:53:43.000Z",
+   "summary": "A new teaser trailer for the upcoming movie Pokémon: Wild Card has been released and the movie has also gotten an official synopsis. It is scheduled for release in Japan during summer 2027 but no specific timeframe for its English release…",
+   "source": "pokejungle",
+   "lang": "en"
+  },
+  {
+   "title": "LAIC 2026: My Experience",
+   "link": "https://pokemongohub.net/post/story/laic-2026-my-experience/",
+   "date": "2026-12-08T11:35:04.000Z",
+   "summary": "LAIC 2026: My Journey to Brazil Travelling across the world to compete in a tournament is not something you get to do every day. However, this was the case for me. Coming all the way from Perth, Western Australia, to São Paulo, Brazil…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Alolan Golem Raid Guide",
+   "link": "https://pokemongohub.net/post/guide/alolan-golem-raid-guide/",
+   "date": "2026-12-08T02:23:03.000Z",
+   "summary": "Alolan Golem is a /-type Tier 3 Raid Boss in Pokémon GO. Top counters include strong -type Pokémon (owing to its double weakness) as well as , . and types. After the raid, you’ll encounter an Alolan Golem with the following CP values: 1608…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Canceled Pokemon anime would have featured Ash’s father and human-like Pokemon",
+   "link": "https://www.dexerto.com/pokemon/canceled-pokemon-anime-would-have-featured-ashs-father-and-human-like-pokemon-3434320/",
+   "date": "2026-12-06T15:37:14.000Z",
+   "summary": "Set before Ash’s first encounter with Pikachu, the anime would have followed his mother, Delia Ketchum, during her teenage years.",
+   "source": "dexerto",
+   "lang": "en"
+  },
+  {
+   "title": "Pokemon gets luxury fashion collection featuring $500 Pikachu heels",
+   "link": "https://www.dexerto.com/pokemon/pokemon-gets-luxury-fashion-collection-featuring-500-pikachu-heels-3434155/",
+   "date": "2026-12-05T11:50:23.000Z",
+   "summary": "The collaboration coincides with Pokemon’s 30th anniversary and features various clothes and accessories branded with mostly Gen 1 Pokemon.",
+   "source": "dexerto",
+   "lang": "en"
+  }
+ ]
+}
