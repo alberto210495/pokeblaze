@@ -1,0 +1,448 @@
+{
+ "updated": "2027-01-02T06:30:45.901Z",
+ "sources": [
+  {
+   "id": "pokejungle",
+   "name": "PokéJungle",
+   "site": "https://pokejungle.net",
+   "lang": "en",
+   "ok": true
+  },
+  {
+   "id": "pokemonblog",
+   "name": "Pokémon Blog",
+   "site": "https://pokemonblog.com",
+   "lang": "en",
+   "ok": true
+  },
+  {
+   "id": "dexerto",
+   "name": "Dexerto",
+   "site": "https://www.dexerto.com/pokemon/",
+   "lang": "en",
+   "ok": true
+  },
+  {
+   "id": "gohub",
+   "name": "Pokémon GO Hub",
+   "site": "https://pokemongohub.net",
+   "lang": "en",
+   "ok": true
+  },
+  {
+   "id": "nintendolife",
+   "name": "Nintendo Life",
+   "site": "https://www.nintendolife.com",
+   "lang": "en",
+   "ok": true
+  },
+  {
+   "id": "siliconera",
+   "name": "Siliconera",
+   "site": "https://www.siliconera.com",
+   "lang": "en",
+   "ok": true
+  },
+  {
+   "id": "nintenderos",
+   "name": "Nintenderos",
+   "site": "https://www.nintenderos.com",
+   "lang": "es",
+   "ok": true
+  }
+ ],
+ "items": [
+  {
+   "title": "Toedscool and Toedscruel — Origin of Species",
+   "link": "https://pokejungle.net/2027/01/01/toedscool-and-toedscruel-origin-of-species/",
+   "date": "2027-01-02T04:48:11.000Z",
+   "summary": "In this recurring series, I’ll analyze the origins of Pokémon designs and their allusions to Mediterranean culture from Pokémon Scarlet and Pokémon Violet. Toedscool This Pokémon looks a lot like Tentacool, but appears to be based on a…",
+   "source": "pokejungle",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon Champions offers free Ampharos, Ampharosite and 2,027 VP for New Year",
+   "link": "https://pokemonblog.com/2027/01/01/pokemon-champions-offers-free-ampharos-ampharosite-and-2027-vp-for-new-year/",
+   "date": "2027-01-02T04:26:02.000Z",
+   "summary": "Pokémon Champions players can claim Ampharos, its Mega Stone Ampharosite and 2,027 VP through a New Year’s login campaign running from Dec. 31, 2026, at 6 p.m. PST to Jan. 13, 2027, at 5:59 p.m. PST. Log in to either the Nintendo Switch or…",
+   "source": "pokemonblog",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon TV highlights Ash’s effort to save Cyndaquil from Team Rocket",
+   "link": "https://pokemonblog.com/2027/01/01/pokemon-tv-highlights-ashs-effort-to-save-cyndaquil-from-team-rocket/",
+   "date": "2027-01-02T04:21:21.000Z",
+   "summary": "Pokémon TV shared a clip from Pokémon: The Johto Journeys on Jan. 1, 2027, featuring Ash coming to Cyndaquil’s aid as Team Rocket threatens the Pokémon. The scene spotlights Ash’s willingness to put himself in danger to protect Pokémon he…",
+   "source": "pokemonblog",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon Sleep gives players 2,027 Sleep Points and 100 Dream Coins for New Year",
+   "link": "https://pokemonblog.com/2027/01/01/pokemon-sleep-gives-players-2027-sleep-points-and-100-dream-coins-for-new-year/",
+   "date": "2027-01-02T04:19:16.000Z",
+   "summary": "Pokémon Sleep players can claim a New Year’s gift from Professor Neroli by logging in between Jan. 1 at 2 a.m. and Jan. 9 at 8:59 a.m. The gift includes 2,027 Sleep Points and 100 Dream Coins, available through the Gift Box icon in the…",
+   "source": "pokemonblog",
+   "lang": "en"
+  },
+  {
+   "title": "Nintendo and Pokémon celebrate 2027 with New Year messages",
+   "link": "https://pokemonblog.com/2027/01/01/nintendo-and-pokemon-celebrate-2027-with-new-year-messages/",
+   "date": "2027-01-02T04:17:37.000Z",
+   "summary": "Nintendo of America and Pokémon welcomed 2027 with celebratory social media posts, sharing new-year artwork featuring Mario and Luigi leaping around the numbers “2027” and a festive scene from Pokémon Pokopia. The Pokémon post wished fans…",
+   "source": "pokemonblog",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon GO Treecko Community Day Classic returns worldwide Jan. 2",
+   "link": "https://pokemonblog.com/2027/01/01/pokemon-go-treecko-community-day-classic-returns-worldwide-jan-2/",
+   "date": "2027-01-02T04:15:09.000Z",
+   "summary": "Pokémon GO’s January 2027 Community Day Classic featuring Treecko takes place worldwide Saturday, Jan. 2, from 2 to 5 p.m. local time, with the Wood Gecko Pokémon appearing more often in the wild and boosted chances to encounter Shiny…",
+   "source": "pokemonblog",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon Kids TV releases Hypno and Munna sleep challenge episode",
+   "link": "https://pokemonblog.com/2027/01/01/pokemon-kids-tv-releases-hypno-and-munna-sleep-challenge-episode/",
+   "date": "2027-01-02T04:13:36.000Z",
+   "summary": "Pokémon Kids TV Japan has released the ninth episode of its “Chanchihō Challenge Channel,” featuring Hypno and Munna in a sleep-themed challenge. The Dec. 31, 2026, video stars Miku Ito as Chanchihō, Karin Oda as Harumi, Moe Toyota as…",
+   "source": "pokemonblog",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon Sleep fixes Dream Coin reward distribution bug",
+   "link": "https://pokemonblog.com/2027/01/01/pokemon-sleep-fixes-dream-coin-reward-distribution-bug/",
+   "date": "2027-01-02T04:12:39.000Z",
+   "summary": "Pokémon Sleep has resolved a bug that prevented Dream Coins from being distributed correctly under certain conditions. The issue was fixed with a server update, and affected players will receive a gift in their Gift Boxes at a later date…",
+   "source": "pokemonblog",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon Masters EX launches five-week Roll Cake Challenge and Marnie Poké Fair",
+   "link": "https://pokemonblog.com/2027/01/01/pokemon-masters-ex-launches-five-week-roll-cake-challenge-and-marnie-poke-fair/",
+   "date": "2027-01-02T04:11:05.000Z",
+   "summary": "Pokémon Masters EX is running the Five Consecutive Weeks Roll Cake Challenge through Feb. 4, 2027, with a different Roll Cake available each week for completing that week’s missions. Week 1 runs Dec. 31 to Jan. 7, followed by weekly…",
+   "source": "pokemonblog",
+   "lang": "en"
+  },
+  {
+   "title": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked",
+   "link": "https://www.nintendolife.com/news/2027/01/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
+   "date": "2027-01-02T00:00:00.000Z",
+   "summary": "Update: Three more sets listed. : LEGO and The Pokémon Company have already confirmed more \"Smart Play\" Pokémon sets will be arriving in 2027, and to add to this, it looks like another one might have been leaked. Read the full article on…",
+   "source": "nintendolife",
+   "lang": "en"
+  },
+  {
+   "title": "Treecko Community Day Classic: A PvE Analysis on Sceptile",
+   "link": "https://pokemongohub.net/post/meta/treecko-community-day-classic-a-pve-analysis-on-sceptile/",
+   "date": "2027-01-01T20:05:37.000Z",
+   "summary": "Greetings Trainers! A Happy New Year to everyone! And just as it was in 2026, the events in Pokémon GO are in full swing as 2027 starts. Treecko Community Day Classic is happening this Saturday. The big draw for raiders is access to a…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Anime Pokémon: Rica Matsumoto, voz de Ash en japonés, y sus supuestos conflictos con el equipo estarían complicando el regreso del personaje",
+   "link": "https://www.nintenderos.com/2027/01/anime-pokemon-rica-matsumoto-voz-de-ash-en-japones-y-sus-supuestos-conflictos-con-el-equipo-estarian-complicando-el-regreso-del-personaje/",
+   "date": "2027-01-01T18:55:54.000Z",
+   "summary": "Como sabéis, en Japón se estrenó el arco especial del anime de Pokémon, así como la primera temporada que no se centraba en Ash, conocida como Horizontes Pokémon. Pues bien, tras el avance del arco de Noroteo en Japón, ahora, según rumores…",
+   "source": "nintenderos",
+   "lang": "es"
+  },
+  {
+   "title": "Pokémon Sleep: New Year’s 2027 Gift",
+   "link": "https://pokemongohub.net/post/sleep/pokemon-sleep-new-years-2027-gift/",
+   "date": "2027-01-01T10:14:33.000Z",
+   "summary": "Happy new year Pokémon Sleep researchers! To celebrate the New Year and kick off 2027 there are surprise gifts awaiting in your Pokémon Sleep gift box, and some extra bonuses for the New Year event. The following bonuses will occur…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "TCG Pocket Promo Pack C Series Vol.2: Mega Victreebel ex, Exclusive Cards & Missions",
+   "link": "https://pokemongohub.net/post/tcg-pocket/tcg-pocket-promo-pack-c-series-vol-2-mega-victreebel-ex-exclusive-cards-missions/",
+   "date": "2026-12-31T20:35:43.000Z",
+   "summary": "Happy New Year 2027, Pokémon TCG Pocket players! Are you ready to kick off 2027 with a brand new Mega Evolution ex? The Promo Pack C Series Vol. 2 event swings in Mega Victreebel ex into the roster, and revamps the Daily Missions by adding…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Special New Year’s Day Daily Adventure Egg!",
+   "link": "https://pokemongohub.net/post/news/special-new-years-day-daily-adventure-egg/",
+   "date": "2026-12-31T19:06:06.000Z",
+   "summary": "On New Year’s Day a special version of the Daily Adventure Egg is available to all trainers who log in on January 1st 2027, with bonus XP to kick off the new year in style! The New Year’s Day Daily Adventure Egg is available to Trainers at…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon News This Week: Best of 2026 Pokémon Center, Pokopia Delibird Gift Swap, Lil’ Friends Plushies and More",
+   "link": "https://pokemongohub.net/post/news/pokemon-news-this-week-best-of-2026-pokemon-center-pokopia-delibird-gift-swap-lil-friends-plushies-and-more/",
+   "date": "2026-12-31T10:20:54.000Z",
+   "summary": "The holiday season means a quieter week for Pokémon news! But still news nonetheless. Lil’ Friends key chains, 30th anniversary quizzes, Pokémon Center restocks, Pokopia events and more. To celebrate 2026 at the Pokémon Center, some of the…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Best of 2026 Pokémon GO AR Showcase",
+   "link": "https://pokemongohub.net/post/ar/best-of-2026-pokemon-go-ar-showcase/",
+   "date": "2026-12-31T09:41:49.000Z",
+   "summary": "I hope you all had a safe, healthy and happy 2026! To round out the year we asked our amazing AR community to submit their best Pokémon GO AR photographs that they took in 2026. For the first AR Showcase of 2027 we want to see you…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon TCG Pocket January 2027 Premium Pass Lineup & Missions",
+   "link": "https://pokemongohub.net/post/tcg-pocket/pokemon-tcg-pocket-january-2027-premium-pass-lineup-missions/",
+   "date": "2026-12-31T06:05:53.000Z",
+   "summary": "A very happy new year to all you Pokémon TCG Pocket players! Here’s to another year of iconic sets, jaw-dropping artwork, and thrilling battles! For Premium Pass players, you will be starting 2027 with a super adorable Togepi Full Art…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Japanese fans want Pokemon Bank shut down early to keep rare monsters away from westerners",
+   "link": "https://www.dexerto.com/pokemon/japanese-fans-want-pokemon-bank-shut-down-early-to-keep-rare-monsters-away-from-westerners-3440325/",
+   "date": "2026-12-30T15:45:34.000Z",
+   "summary": "With rare Dream World giveaways back in circulation, some Japanese fans want Pokemon Bank to close ahead of its February deadline.",
+   "source": "dexerto",
+   "lang": "en"
+  },
+  {
+   "title": "Wave 4 of the Pokémon Pokopia Expansion Pass icons are live on Nintendo Switch Online",
+   "link": "https://pokejungle.net/2026/12/30/wave-4-of-the-pokemon-pokopia-expansion-pass-icons-are-live-on-nintendo-switch-online/",
+   "date": "2026-12-30T15:18:51.000Z",
+   "summary": "It’s the last chance to grab Pokémon Pokopia Expansion Pass avatar customization items on the Nintendo Switch Online app! The fourth and final wave, which includes new characters such as Gengar and Corphish, as well as returning…",
+   "source": "pokejungle",
+   "lang": "en"
+  },
+  {
+   "title": "Plusle and Minun Spotlight Hour (December 2026): Last Minute Guide",
+   "link": "https://pokemongohub.net/post/tips-and-tricks/plusle-and-minun-spotlight-hour-december-2026-last-minute-guide/",
+   "date": "2026-12-30T12:11:00.000Z",
+   "summary": "Pokémon Spotlight Hour will feature a different Pokémon and a special bonus for one hour at 6:00 p.m. local time on Thursdays during the month of December. Plusle and Minun Spotlight Hour takes place on December 31st, 2026, from 6:00 to…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon GO New Year’s 2027 Event Guide",
+   "link": "https://pokemongohub.net/post/event/new-years-2027/",
+   "date": "2026-12-29T06:00:28.000Z",
+   "summary": "Pokémon GO’s New Year’s event starts on Tuesday, December 29, 2026, at 10:00 a.m. and ends on Monday, January 4, 2027, at 8:00 p.m. Both times are local. If you’re hunting Shiny Abra, Aipom, or Popplio, start with research. All three have…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Dynamax Magikarp Max Monday: Event Guide",
+   "link": "https://pokemongohub.net/post/news/dynamax-magikarp-max-monday-event-guide/",
+   "date": "2026-12-28T08:21:39.000Z",
+   "summary": "Magikarp Max Monday takes place on December 28th, 2026 when Magikarp will be appearing in power spots all day. This Max Monday is the fourth August Pokémon, and it is the return of Dynamax Magikarp! Dynamax Magikarp is a type which means…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "This Week in Pokémon GO: 28 December – 3 January, 2027",
+   "link": "https://pokemongohub.net/post/news/this-week-in-pokemon-go-28-december-3-january-2027/",
+   "date": "2026-12-27T05:44:47.000Z",
+   "summary": "Happy new year, Trainers! Look for Shiny Abra, Shiny Aipom, and Shiny Popplio in Field Research and Timed Research during Pokémon GO’s New Year’s event. Flashback to Treecko Community Day Classic for the first weekend event of the year…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon Sleep: New Moon Day (January 2027)",
+   "link": "https://pokemongohub.net/post/sleep/pokemon-sleep-new-moon-day-january-2027/",
+   "date": "2026-12-26T21:23:27.000Z",
+   "summary": "The New Moon Day event is back for January 2027 in Pokémon Sleep. This is the twenty first New Moon Day event, and the first of 2027! This event is held once a month for a total of three days—on the day of the new moon and the days before…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Dentist accepts Pokemon cards as payment for dental treatments",
+   "link": "https://www.dexerto.com/entertainment/dentist-accepts-pokemon-cards-as-payment-for-dental-treatments-3439334/",
+   "date": "2026-12-26T15:42:38.000Z",
+   "summary": "A dentist in Mexico has started accepting Pokemon cards as an alternative form of payment for treatments ranging from fillings to tooth extractions.",
+   "source": "dexerto",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon GO Chingling Hatch Day (December 2026)",
+   "link": "https://pokemongohub.net/post/event/pokemon-go-chingling-hatch-day-december-2026/",
+   "date": "2026-12-26T07:00:52.000Z",
+   "summary": "Chingling Hatch Day takes place in Pokémon GO on Saturday, December 26, 2026, from 11:00 a.m. to 5:00 p.m. local time. Chingling will hatch more frequently from 2 km Eggs collected during the event, with boosted Shiny odds, double Hatch…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon GO Introduces New Privacy Setting to Hide Catch Locations",
+   "link": "https://pokemongohub.net/post/news/pokemon-go-introduces-new-privacy-setting-to-hide-catch-locations/",
+   "date": "2026-12-25T08:46:06.000Z",
+   "summary": "A new Pokémon GO setting lets you hide where you caught your Pokémon for eight hours at a time. Find out where to enable it and when to turn it back on. The post Pokémon GO Introduces New Privacy Setting to Hide Catch Locations appeared…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon GO Holiday Gift Timed Research Tasks and Rewards",
+   "link": "https://pokemongohub.net/post/news/pokemon-go-holiday-gift-timed-research-2026/",
+   "date": "2026-12-24T18:05:11.000Z",
+   "summary": "Trainers, log in to Pokémon GO on Friday, December 25, 2026 to receive a free Holiday Gift Timed Research featuring Delibird wearing a holiday ribbon, Sudowoodo wearing holiday attire, and Rolycoly! All five tasks are already completed!…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon News This Week: Global Challenge III, Dolly Noire, Replica Evolution Stones and More",
+   "link": "https://pokemongohub.net/post/news/pokemon-news-this-week-global-challenge-iii-dolly-noire-replica-evolution-stones-and-more/",
+   "date": "2026-12-24T15:47:38.000Z",
+   "summary": "Happy holiday trainers! The holiday season may be in full swing, but the Pokémon news and 30th anniversary celebrations still continue on. Get ready for the opportunity to test your mettle and earn prizes in the 2027 Global Challenge III…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "How to Prepare for Chingling Hatch Day in Pokémon GO",
+   "link": "https://pokemongohub.net/post/guide/how-to-prepare-for-chingling-hatch-day-in-pokemon-go/",
+   "date": "2026-12-24T07:50:24.000Z",
+   "summary": "Chingling Hatch Day takes place this weekend, on Saturday, December 26, from 11:00 a.m. to 5:00 p.m. local time. PokéStops will hand out far more 2 km Eggs than usual, and Chingling will hatch from them at a much higher rate with boosted…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Delibird Spotlight Hour",
+   "link": "https://pokemongohub.net/post/tips-and-tricks/delibird-spotlight-hour-december-2026-last-minute-guide/",
+   "date": "2026-12-24T06:00:20.000Z",
+   "summary": "Pokémon Spotlight Hour will feature a different Pokémon and a special bonus for one hour at 6:00 p.m. local time on Thursday during the month of December. Delibird Spotlight Hour takes place on December 24th, 2026, from 6:00 to 7:00 pm…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Is Ice Beam+ Mega Glalie Worth it for Pokémon GO PvE",
+   "link": "https://pokemongohub.net/post/meta/is-ice-beam-mega-glalie-worth-it-for-pokemon-go-pve/",
+   "date": "2026-12-23T21:32:24.000Z",
+   "summary": "Hello Trainers! Pokémon GO’s annual Winter Holiday 2026 Event has started. The headline for raiders, along with the various costume Pokémon, is Mega Glalie. Trainers can now raise its Mega Level all the way to Super Max for the first time…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Wave 3 of the Pokémon Pokopia Expansion Pass icons are live on Nintendo Switch Online",
+   "link": "https://pokejungle.net/2026/12/23/wave-3-of-the-pokemon-pokopia-expansion-pass-icons-are-live-on-nintendo-switch-online/",
+   "date": "2026-12-23T17:06:46.000Z",
+   "summary": "New and returning avatar customization items are available in the Nintendo Switch Online app to celebrate the release of Pokémon Pokopia Expansion Pass Part 2 Dazzling Decorations. Wave 3 will be available until until December 29 at 6:59…",
+   "source": "pokejungle",
+   "lang": "en"
+  },
+  {
+   "title": "PokéXciting! Manila 2027",
+   "link": "https://pokemongohub.net/post/event/pokexciting-manila-2026/",
+   "date": "2026-12-23T08:19:47.000Z",
+   "summary": "PokéXciting! is coming to Manila for the next stop of Pokémon’s 30th anniversary tour. The free event takes place at SM Mall of Asia from January 23 to 24, 2027. For Pokémon GO players, the main attraction is PokéXciting! Pikachu in a red…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Mega Glalie Raid Guide",
+   "link": "https://pokemongohub.net/post/guide/mega-glalie-raid-guide/",
+   "date": "2026-12-23T08:00:28.000Z",
+   "summary": "Mega Glalie is a pure type Mega Raid boss. Best Mega Glalie raid counters include powerful , , , and types, with a mixed range of different counters available to help you defeat it. Depending on your levels and counters, we would recommend…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon Pokopia patch 3.0.1 details and limited-time Mystery Gifts",
+   "link": "https://pokejungle.net/2026/12/22/pokemon-pokopia-patch-3-0-1-details-and-limited-time-mystery-gifts/",
+   "date": "2026-12-23T05:07:24.000Z",
+   "summary": "A new update has been released for Pokémon Pokopia which fixes several bugs, and players can also claim three new Mystery Gifts for a limited time to get some new furniture and materials. Version 3.0.1 patch notes The minor 3.0.1 update…",
+   "source": "pokejungle",
+   "lang": "en"
+  },
+  {
+   "title": "PSA gifts girl the gold Mewtwo card that distracted her from a mountain lion",
+   "link": "https://www.dexerto.com/pokemon/psa-gifts-girl-the-gold-mewtwo-card-that-distracted-her-from-a-mountain-lion-3438882/",
+   "date": "2026-12-22T17:42:58.000Z",
+   "summary": "PSA has gifted an 11-year-old Pokemon fan the gold Mewtwo card she was daydreaming about when she walked past a mountain lion.",
+   "source": "dexerto",
+   "lang": "en"
+  },
+  {
+   "title": "Mega Raichu X plushie giveaway from PokéJungle and Meccha Japan!",
+   "link": "https://pokejungle.net/2026/12/22/mega-raichu-x-plushie-giveaway-from-pokejungle-and-meccha-japan/",
+   "date": "2026-12-22T16:58:55.000Z",
+   "summary": "This Mega Raichu X can’t lend you any electricity for your holiday lights, but it is a great plushie — and the prize of this month’s giveaway! Our website sponsor Meccha Japan has generously provided a Kimi Ni Kimeta plushie to give away…",
+   "source": "pokejungle",
+   "lang": "en"
+  },
+  {
+   "title": "Pokémon GO Winter Holiday 2026 Event Guide",
+   "link": "https://pokemongohub.net/post/event/pokemon-go-winter-holiday-2026/",
+   "date": "2026-12-21T21:30:50.000Z",
+   "summary": "Shiny Rolycoly makes its Pokémon GO debut in one-star raids and GO Pass encounters during Winter Holiday 2026, which runs from Tuesday, December 22, at 10:00 a.m. to Monday, December 28, at 8:00 p.m. local time. Winter Holiday GO Pass…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Holiday Cup 2026 PvP Meta Analysis",
+   "link": "https://pokemongohub.net/post/meta/holiday-cup-2026-pvp-meta-analysis/",
+   "date": "2026-12-21T08:27:05.000Z",
+   "summary": "I have found as I have gotten older that I am not who I once was, and have to adjust accordingly. As a Pokémon GO player, my early years in the game of heavy grinding and hitting every community event have morphed into making it when I can…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Card shop claims kid pulled $11,000 in RGB Mew Pokemon cards from one pack",
+   "link": "https://www.dexerto.com/pokemon/card-shop-claims-kid-pulled-11000-in-rgb-mew-pokemon-cards-from-one-pack-3438353/",
+   "date": "2026-12-20T19:07:18.000Z",
+   "summary": "A game store says a kid pulled all three RGB Mew cards from one Pokemon pack, but collectors want video proof.",
+   "source": "dexerto",
+   "lang": "en"
+  },
+  {
+   "title": "This Week in Pokémon GO: December 21–27, 2026",
+   "link": "https://pokemongohub.net/post/event/this-week-in-pokemon-go-december-21-27-2026/",
+   "date": "2026-12-20T11:01:16.000Z",
+   "summary": "Happy holidays, Trainers! If you’re hoping to hatch a Shiny Chingling this Saturday, start clearing out your Egg storage on Tuesday. Once you reach Rank 1 on the Winter Holiday GO Pass, Eggs you put in Incubators during the event take half…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Dynamax Alolan Sandshrew Max Monday: Event Guide",
+   "link": "https://pokemongohub.net/post/guide/dynamax-alolan-sandshrew-max-monday-event-guide/",
+   "date": "2026-12-20T10:02:02.000Z",
+   "summary": "Alolan Sandshrew Max Monday takes place on Monday, December 21, 2026, from 6:00 a.m. to 7:00 p.m. local time, when Sandshrew will be appearing in Power Spots. This Max Monday is the third in December and it is the debut of Dynamax Alolan…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Wave 2 of the Pokémon Pokopia Expansion Pass icons are live on Nintendo Switch Online",
+   "link": "https://pokejungle.net/2026/12/20/wave-2-of-the-pokemon-pokopia-expansion-pass-icons-are-live-on-nintendo-switch-online/",
+   "date": "2026-12-20T06:12:35.000Z",
+   "summary": "The second wave of Pokémon Pokopia Expansion Pass avatar icons, backgrounds, and frames is now available through the Nintendo Switch Online app on Nintendo Switch and Switch 2. These elements will remain available to redeem until December…",
+   "source": "pokejungle",
+   "lang": "en"
+  },
+  {
+   "title": "TCG Pocket Legend of the Silver Ocean Trainer Card Analysis",
+   "link": "https://pokemongohub.net/post/tcg-pocket/tcg-pocket-legend-of-the-silver-ocean-trainer-card-analysis/",
+   "date": "2026-12-19T22:34:39.000Z",
+   "summary": "The new Legend of the Silver Ocean set in Pokémon TCG Pocket has brought a slew of rather interesting ex cards that stir up the meta to a certain degree, although they aren’t the best powerhouses in combat. So do the Trainer cards offer…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Clodsire Raid Guide",
+   "link": "https://pokemongohub.net/post/guide/clodsire-raid-guide/",
+   "date": "2026-12-19T22:08:27.000Z",
+   "summary": "Clodsire is a Tier 3 /-type Raid Boss in Pokemon GO. The best counters to Clodsire are strong , , , and types. When captured, Clodsire can have the following CP ranges: 1051 CP to 1115 CP without a weather boost 1313 CP to 1394 CP when…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "Tangrowth Raid Guide",
+   "link": "https://pokemongohub.net/post/guide/tangrowth-raid-guide/",
+   "date": "2026-12-19T22:07:20.000Z",
+   "summary": "Tangrowth is a Tier 3 -type Raid Boss in Pokemon GO. The best Tangrowth counters are strong , , , , and types. When captured, Tangrowth can have the following CP ranges: 1653 CP to 1731 CP without a weather boost 2067 CP to 2164 CP when…",
+   "source": "gohub",
+   "lang": "en"
+  },
+  {
+   "title": "TCG Pocket Legend of the Silver Ocean Emblem Event",
+   "link": "https://pokemongohub.net/post/tcg-pocket/tcg-pocket-legend-of-the-silver-ocean-emblem-event/",
+   "date": "2026-12-19T18:58:36.000Z",
+   "summary": "Test your battle chops for the Legend of the Silver Ocean meta with its Emblem event in Pokémon TCG Pocket. Complete 9 wins to earn a Legend of the Silver Ocean Gold Emblem while also blazing through the event’s Battle Rally Missions…",
+   "source": "gohub",
+   "lang": "en"
+  }
+ ]
+}
